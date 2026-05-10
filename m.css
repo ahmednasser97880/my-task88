@@ -1,0 +1,81 @@
+/* التنسيق العام */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; 
+}
+
+body {
+    display: flex;
+    height: 100vh;
+    background-color: #fff; 
+}
+
+/* النافبار - Navigation Bar  */
+.sidebar {
+    width: 100px;
+    background-color: #f8f9fa;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding-top: 50px;
+    border-right: 1px solid #ddd;
+}
+
+.sidebar a {
+    text-decoration: none;
+    color: #333;
+    padding: 15px 0;
+    font-weight: bold;
+    writing-mode: vertical-rl;
+    transition: 0.3s;
+}
+
+.sidebar a:hover { color: #007bff; }
+
+/* الحاوية الأساسية */
+.main-container {
+    display: flex;
+    flex: 1;
+}
+
+/* القسم الأسود */
+.info-section {
+    flex: 1;
+    background-color: #000;
+    color: #fff;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50px 0 50px 0; /* رادياس فوق وتحت  */
+    margin: 15px;
+    text-align: center;
+}
+
+/* القسم الأبيض */
+.image-section {
+    flex: 1;
+    display: flex;
+    align-items: flex-end;
+    justify-content: center;
+    overflow: hidden;
+}
+
+.profile-img {
+    max-width: 90%;
+    transform: translateY(100%);
+    animation: slideUp 1.2s ease-out forwards; 
+}
+
+@keyframes slideUp { to { transform: translateY(0); } }
+
+/* تنسيق الجداول والقوائم لصفحة About  */
+table { width: 80%; border-collapse: collapse; margin: 20px auto; color: #fff; }
+table, th, td { border: 1px solid #fff; padding: 10px; }
+
+/* تنسيق الفورم لصفحة Contact  */
+form { display: flex; flex-direction: column; gap: 10px; width: 300px; margin: auto; }
+input { padding: 10px; border-radius: 5px; border: 1px solid #ccc; }
+button { padding: 10px; background: #fff; color: #000; font-weight: bold; cursor: pointer; }
